@@ -1,0 +1,21 @@
+{
+  "private": true,
+  "name": "rewardsbingfree",
+  "version": "1.0.0",
+  "description": "Automate rewards for Microsoft Bing, free your hands!",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "bing",
+    "rewards",
+    "auto"
+  ],
+  "author": "litilexuezha",
+  "license": "MIT",
+  "dependencies": {
+    "puppeteer-core": "^24.19.0"
+  }
+}
