@@ -4,3 +4,5 @@ package-lock.json
 dist/
 .vs*/
 browser_data/
+.env
+bing_search_ext/
