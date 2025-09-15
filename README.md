@@ -1,7 +1,11 @@
 # Rewards Bing Free
 
 > [!CAUTION]
-> Your Microsoft Rewards account has been suspended.
+> Your Microsoft Rewards account has been suspended.\
+> Microsoft Rewards account is temporarily restricted
+
+> [!WARNING]
+> Unusual search activity may limit your ability to earn points
 
 ```shell
 $ node index.js -xK 3
